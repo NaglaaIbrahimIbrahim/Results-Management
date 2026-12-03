@@ -1,0 +1,42 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #253858;
+    font-weight: bold;
+}
+
+h3 {
+    color: #34495e;
+    margin-bottom: 15px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#errorBox {
+    font-weight: bold;
+}
+
+#studentsDisplay, #reportBox {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
